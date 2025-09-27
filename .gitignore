@@ -1,0 +1,11 @@
+bin/
+obj/
+*.db
+*.sqlite
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vscode/
+appsettings.Development.json
+.env
